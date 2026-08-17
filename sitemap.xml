@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <url>
+    <loc>https://raasta.pk/index.php</loc>
+    <lastmod>2026-08-17</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://raasta.pk/cinema.php</loc>
+    <lastmod>2026-08-17</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1489599162946-4dc5f36e1024</image:loc>
+      <image:title>Cinema ticket booking Pakistan</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://raasta.pk/events.php</loc>
+    <lastmod>2026-08-17</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3</image:loc>
+      <image:title>Events in Pakistan — concerts, sports, festivals</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://raasta.pk/attractions.php</loc>
+    <lastmod>2026-08-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1545152090-7b5d7de4e5ea</image:loc>
+      <image:title>Pakistan attractions — Lahore Fort, museums, parks</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://raasta.pk/tours.php</loc>
+    <lastmod>2026-08-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1589308078059-be1415eab4c3</image:loc>
+      <image:title>Guided tours Pakistan — Hunza, Swat, Lahore</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://raasta.pk/partner.php</loc>
+    <lastmod>2026-08-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://raasta.pk/signin.php</loc>
+    <lastmod>2026-08-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+
+  <url>
+    <loc>https://raasta.pk/signup.php</loc>
+    <lastmod>2026-08-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+
+</urlset>
